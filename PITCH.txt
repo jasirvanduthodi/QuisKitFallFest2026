@@ -1,0 +1,40 @@
+QUANTUMFIN | FRAUD TRIAGE ON REAL PAYMENTS
+Three-minute recording script
+
+0:00–0:30 · Open with the operational question
+Imagine a payments team that can investigate only one transaction in a
+thousand. A missed fraud can cost a customer money. A false flag can
+delay access to money. We asked which model would find the most fraud
+in those first few alerts.
+
+0:30–1:10 · Show the architecture in the README
+We evaluated on 284,807 real, anonymized card payments from a Worldline
+and ULB research release. We trained on earlier transactions and tested
+on a later window with 75 frauds. The matched RBF and quantum models
+used the same training transactions and three features. The quantum
+kernel measured how closely two transactions' encoded states overlapped.
+We also ran a classical RBF model using all 29 input features.
+
+1:10–2:00 · Show the review-capacity curve in the notebook
+With capacity to review one percent of payments, the matched classical
+and quantum models each surfaced 65 of the 75 fraud cases. When the
+queue narrowed to one payment in a thousand, the classical model
+surfaced 46 cases and the quantum model surfaced 28. The classical
+model also ranked fraud better overall and scored faster. The curve
+shows why a comparison at a single review budget can miss an important
+difference for teams with limited capacity.
+
+2:00–2:35 · Show the circuit audit
+The quantum model comparison used ideal statevectors. We then selected
+32 kernel entries and measured them in a simulator that uses an IBM
+Manila calibration snapshot. The three-qubit overlap circuit compiled
+to depth 39. Eight additional calibration circuits helped reduce mean
+kernel error from about 0.150 to 0.073. The audit measures how much
+of the ideal similarity signal survives modeled device noise.
+
+2:35–3:00 · Close on the implementation decision
+We would use the classical ranking for this benchmark. The real data
+cover two days of European card payments, so the next step for
+financial inclusion is a shadow pilot with a mobile-money operator.
+Measure confirmed fraud, legitimate flags and how long reviews delay
+access to funds before introducing any customer-facing decisions.

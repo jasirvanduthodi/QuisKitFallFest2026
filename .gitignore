@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+paysim.zip
+PS_*.csv
+
+# Earlier exploratory notebooks and toy-data outputs
+qvc-qnn.ipynb
+quantum-kernel-methods.ipynb
+quantumfin_500.csv
+quantumfin_results.csv
+QuantumFin_Final_Results.csv
+
+creditcardfraud.zip
+creditcard.csv

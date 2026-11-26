@@ -1,0 +1,10 @@
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.2
+qiskit==2.2.3
+qiskit-aer==0.17.2
+qiskit-ibm-runtime==0.43.1
+matplotlib==3.10.7
+nbconvert==7.16.6
+ipykernel==7.1.0
+ibm-platform-services==0.77.2
